@@ -5,6 +5,9 @@ unreleased
   * Work around some terminals' alternative handling of line endings
     within bracketed paste data.
 
+  * Fix issue with some terminals highlighting cleared lines. Thanks
+    to Jamie Lentin for the fix (and patience).
+
 3.3.5
 
   * Fixed initialization of bracketed paste handling.
